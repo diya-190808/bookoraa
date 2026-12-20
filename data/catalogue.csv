@@ -1,0 +1,221 @@
+book_id,title,author,language,original_language,first_published,year_is_approximate,genre,audience,reading_level,seattle_checkouts_book_2024_2026,seattle_checkouts_ebook_2024_2026,seattle_checkouts_audiobook_2024_2026
+BK0001,Ponniyin Selvan,Kalki Krishnamurthy,Tamil,Tamil,1955,False,Historical fiction,Adult,18+,,,
+BK0002,Sivagamiyin Sabatham,Kalki Krishnamurthy,Tamil,Tamil,1948,False,Historical fiction,Adult,18+,,,
+BK0003,Parthiban Kanavu,Kalki Krishnamurthy,Tamil,Tamil,1942,False,Historical fiction,Adult,18+,,,
+BK0004,Alai Osai,Kalki Krishnamurthy,Tamil,Tamil,1953,False,Literary fiction,Adult,18+,,,
+BK0005,Thiyaga Bhoomi,Kalki Krishnamurthy,Tamil,Tamil,1939,False,Literary fiction,Adult,18+,,,
+BK0006,Thirukkural,Thiruvalluvar,Tamil,Tamil,-300,True,Poetry & classics,All ages,18+,,,
+BK0007,Silappathikaram,Ilango Adigal,Tamil,Tamil,200,True,Poetry & classics,Adult,18+,,,
+BK0008,Manimekalai,Seethalai Saathanar,Tamil,Tamil,550,True,Poetry & classics,Adult,18+,,,
+BK0009,Aathichoodi,Avvaiyar,Tamil,Tamil,1100,True,Poetry & classics,Children,4-6,,,
+BK0010,Bharathiyar Kavithaigal,Subramania Bharati,Tamil,Tamil,1921,False,Poetry & classics,All ages,13-17,,,
+BK0011,Kuyil Paatu,Subramania Bharati,Tamil,Tamil,1912,False,Poetry & classics,All ages,13-17,,,
+BK0012,Panchali Sabatham,Subramania Bharati,Tamil,Tamil,1912,False,Poetry & classics,All ages,10-12,,,
+BK0013,Mohamul,Thi. Janakiraman,Tamil,Tamil,1964,True,Literary fiction,Adult,18+,,,
+BK0014,Amma Vanthaal,Thi. Janakiraman,Tamil,Tamil,1966,False,Literary fiction,Adult,18+,,,
+BK0015,Oru Puliyamarathin Kathai,Sundara Ramaswamy,Tamil,Tamil,1966,False,Literary fiction,Adult,18+,,,
+BK0016,J.J. Sila Kurippugal,Sundara Ramaswamy,Tamil,Tamil,1981,False,Literary fiction,Adult,18+,,,
+BK0017,Karukku,Bama,Tamil,Tamil,1992,False,Memoir,Adult,18+,,,
+BK0018,Sangati,Bama,Tamil,Tamil,1994,False,Literary fiction,Adult,18+,,,
+BK0019,Koolamaadhari,Perumal Murugan,Tamil,Tamil,2000,False,Literary fiction,Adult,18+,,,
+BK0020,Madhorubagan,Perumal Murugan,Tamil,Tamil,2010,False,Literary fiction,Adult,18+,,,
+BK0021,Pookuzhi,Perumal Murugan,Tamil,Tamil,2013,False,Literary fiction,Adult,18+,,,
+BK0022,Poonachi,Perumal Murugan,Tamil,Tamil,2016,False,Literary fiction,Adult,18+,,,
+BK0023,Velpari,Su. Venkatesan,Tamil,Tamil,2018,False,Historical fiction,Adult,18+,,,
+BK0024,Kaaval Kottam,Su. Venkatesan,Tamil,Tamil,2008,False,Historical fiction,Adult,18+,,,
+BK0025,Kadal Pura,Sandilyan,Tamil,Tamil,1967,False,Historical fiction,Adult,18+,,,
+BK0026,Yavana Rani,Sandilyan,Tamil,Tamil,1960,False,Historical fiction,Adult,18+,,,
+BK0027,Udayar,Balakumaran,Tamil,Tamil,2000,True,Historical fiction,Adult,18+,,,
+BK0028,Kallikattu Ithikasam,Vairamuthu,Tamil,Tamil,2001,False,Literary fiction,Adult,18+,,,
+BK0029,Karuvachi Kaaviyam,Vairamuthu,Tamil,Tamil,2004,True,Literary fiction,Adult,18+,,,
+BK0030,En Iniya Iyanthira,Sujatha,Tamil,Tamil,1986,False,Science fiction,Adult,18+,,,
+BK0031,Meendum Jeano,Sujatha,Tamil,Tamil,1987,False,Science fiction,Adult,18+,,,
+BK0032,Karaiyellam Shenbagapoo,Sujatha,Tamil,Tamil,1980,False,Mystery & thriller,Adult,18+,,,
+BK0033,Nylon Kayiru,Sujatha,Tamil,Tamil,1968,False,Mystery & thriller,Adult,18+,,,
+BK0034,Sila Nerangalil Sila Manithargal,Jayakanthan,Tamil,Tamil,1970,False,Literary fiction,Adult,18+,,,
+BK0035,Oru Manithan Oru Veedu Oru Ulagam,Jayakanthan,Tamil,Tamil,1973,False,Literary fiction,Adult,18+,,,
+BK0036,Gopallapurathu Makkal,Ki. Rajanarayanan,Tamil,Tamil,1976,False,Literary fiction,Adult,18+,,,
+BK0037,Thanneer,Ashokamitran,Tamil,Tamil,1973,False,Literary fiction,Adult,18+,,,
+BK0038,18vathu Atchakkodu,Ashokamitran,Tamil,Tamil,1977,False,Literary fiction,Adult,18+,,,
+BK0039,Aram,Jeyamohan,Tamil,Tamil,2011,False,Short stories,Adult,18+,,,
+BK0040,Vishnupuram,Jeyamohan,Tamil,Tamil,1997,False,Literary fiction,Adult,18+,,,
+BK0041,Yaamam,S. Ramakrishnan,Tamil,Tamil,2007,False,Literary fiction,Adult,18+,,,
+BK0042,Kurinji Malar,Na. Parthasarathy,Tamil,Tamil,1960,False,Literary fiction,Adult,18+,,,
+BK0043,Kuruthipunal,Indira Parthasarathy,Tamil,Tamil,1975,False,Literary fiction,Adult,18+,,,
+BK0044,Thuppariyum Sambu,Devan,Tamil,Tamil,1942,False,Humour,All ages,13-17,,,
+BK0045,Washingtonil Thirumanam,Savi,Tamil,Tamil,1950,False,Humour,All ages,13-17,,,
+BK0046,Panchatantra Kathaigal,Vishnu Sharma (retold),Tamil,Sanskrit,300,True,Folk tales,Children,7-9,,,
+BK0047,Tenali Raman Kathaigal,Traditional (retold),Tamil,Telugu,,True,Folk tales,Children,10-12,,,
+BK0048,Vikramadithyan Kathaigal,Traditional (retold),Tamil,Sanskrit,,True,Folk tales,Children,7-9,,,
+BK0049,Mariyathai Raman Kathaigal,Traditional (retold),Tamil,Tamil,,True,Folk tales,Children,10-12,,,
+BK0050,Akbar Birbal Kathaigal,Traditional (retold),Tamil,Hindi,,True,Folk tales,Children,7-9,,,
+BK0051,Godaan,Munshi Premchand,Hindi,Hindi,1936,False,Literary fiction,Adult,18+,,,
+BK0052,Nirmala,Munshi Premchand,Hindi,Hindi,1927,False,Literary fiction,Adult,18+,,,
+BK0053,Idgah,Munshi Premchand,Hindi,Hindi,1933,False,Short stories,Children,7-9,,,
+BK0054,Mansarovar,Munshi Premchand,Hindi,Hindi,1936,False,Short stories,Adult,18+,,,
+BK0055,Gunahon Ka Devta,Dharamvir Bharati,Hindi,Hindi,1949,False,Literary fiction,Adult,18+,,,
+BK0056,Madhushala,Harivansh Rai Bachchan,Hindi,Hindi,1935,False,Poetry & classics,All ages,13-17,,,
+BK0057,Raag Darbari,Shrilal Shukla,Hindi,Hindi,1968,False,Humour,Adult,18+,,,
+BK0058,Tamas,Bhisham Sahni,Hindi,Hindi,1974,False,Historical fiction,Adult,18+,,,
+BK0059,Kamayani,Jaishankar Prasad,Hindi,Hindi,1936,False,Poetry & classics,Adult,18+,,,
+BK0060,Aapka Bunty,Mannu Bhandari,Hindi,Hindi,1971,False,Literary fiction,Adult,18+,,,
+BK0061,Chandrakanta,Devaki Nandan Khatri,Hindi,Hindi,1888,False,Fantasy,Young adult,13-17,,,
+BK0062,Ret Samadhi,Geetanjali Shree,Hindi,Hindi,2018,False,Literary fiction,Adult,18+,,,
+BK0063,Malgudi Days,R. K. Narayan,English,English,1943,False,Short stories,All ages,10-12,19.0,38.0,0.0
+BK0064,Swami and Friends,R. K. Narayan,English,English,1935,False,Children's fiction,Children,7-9,0.0,9.0,0.0
+BK0065,The Guide,R. K. Narayan,English,English,1958,False,Literary fiction,Adult,18+,0.0,27.0,0.0
+BK0066,The English Teacher,R. K. Narayan,English,English,1945,False,Literary fiction,Adult,18+,0.0,0.0,0.0
+BK0067,The Man-Eater of Malgudi,R. K. Narayan,English,English,1961,False,Literary fiction,Adult,18+,0.0,16.0,0.0
+BK0068,Grandmother's Tale,R. K. Narayan,English,English,1992,False,Short stories,Adult,18+,0.0,0.0,0.0
+BK0069,The Room on the Roof,Ruskin Bond,English,English,1956,False,Young adult fiction,Young adult,13-17,0.0,0.0,0.0
+BK0070,The Blue Umbrella,Ruskin Bond,English,English,1980,False,Children's fiction,Children,7-9,0.0,0.0,0.0
+BK0071,"Rusty, the Boy from the Hills",Ruskin Bond,English,English,2002,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0072,Angry River,Ruskin Bond,English,English,1972,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0073,The Night Train at Deoli,Ruskin Bond,English,English,1988,False,Short stories,Young adult,13-17,0.0,0.0,0.0
+BK0074,A Flight of Pigeons,Ruskin Bond,English,English,1978,False,Historical fiction,Young adult,13-17,0.0,0.0,0.0
+BK0075,Grandfather's Private Zoo,Ruskin Bond,English,English,1967,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0076,Grandma's Bag of Stories,Sudha Murty,English,English,2012,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0077,How I Taught My Grandmother to Read,Sudha Murty,English,English,2004,False,Short stories,Children,10-12,0.0,0.0,0.0
+BK0078,Wise and Otherwise,Sudha Murty,English,English,2002,False,Non-fiction,Adult,18+,0.0,0.0,0.0
+BK0079,The Magic Drum and Other Favourite Stories,Sudha Murty,English,English,2006,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0080,The Serpent's Revenge,Sudha Murty,English,English,2016,False,Folk tales,Children,10-12,0.0,0.0,0.0
+BK0081,Three Thousand Stitches,Sudha Murty,English,English,2017,False,Non-fiction,Adult,18+,0.0,0.0,0.0
+BK0082,Wings of Fire,A. P. J. Abdul Kalam,English,English,1999,False,Biography & memoir,All ages,18+,0.0,0.0,0.0
+BK0083,Ignited Minds,A. P. J. Abdul Kalam,English,English,2002,False,Non-fiction,Young adult,13-17,0.0,0.0,0.0
+BK0084,My Journey,A. P. J. Abdul Kalam,English,English,2013,False,Biography & memoir,All ages,18+,0.0,0.0,0.0
+BK0085,The Story of My Experiments with Truth,M. K. Gandhi,English,Gujarati,1927,False,Biography & memoir,Adult,18+,0.0,0.0,0.0
+BK0086,The Discovery of India,Jawaharlal Nehru,English,English,1946,False,History,Adult,18+,0.0,0.0,0.0
+BK0087,Letters from a Father to His Daughter,Jawaharlal Nehru,English,English,1929,False,History,Young adult,13-17,0.0,0.0,0.0
+BK0088,Gitanjali,Rabindranath Tagore,English,Bengali,1910,False,Poetry & classics,All ages,10-12,0.0,0.0,0.0
+BK0089,The Home and the World,Rabindranath Tagore,English,Bengali,1916,False,Literary fiction,Adult,18+,0.0,0.0,0.0
+BK0090,Kabuliwala,Rabindranath Tagore,English,Bengali,1892,False,Short stories,All ages,18+,0.0,0.0,0.0
+BK0091,The God of Small Things,Arundhati Roy,English,English,1997,False,Literary fiction,Adult,18+,236.0,902.0,1904.0
+BK0092,The White Tiger,Aravind Adiga,English,English,2008,False,Literary fiction,Adult,18+,43.0,85.0,151.0
+BK0093,A Suitable Boy,Vikram Seth,English,English,1993,False,Literary fiction,Adult,18+,47.0,0.0,210.0
+BK0094,Midnight's Children,Salman Rushdie,English,English,1981,False,Literary fiction,Adult,18+,168.0,205.0,286.0
+BK0095,Haroun and the Sea of Stories,Salman Rushdie,English,English,1990,False,Fantasy,Young adult,13-17,31.0,117.0,0.0
+BK0096,The Inheritance of Loss,Kiran Desai,English,English,2006,False,Literary fiction,Adult,18+,188.0,363.0,106.0
+BK0097,The Palace of Illusions,Chitra Banerjee Divakaruni,English,English,2008,False,Mythology,Adult,18+,8.0,132.0,316.0
+BK0098,The Immortals of Meluha,Amish Tripathi,English,English,2010,False,Mythology,Young adult,13-17,0.0,91.0,0.0
+BK0099,The Secret of the Nagas,Amish Tripathi,English,English,2011,False,Mythology,Young adult,13-17,0.0,57.0,0.0
+BK0100,The Oath of the Vayuputras,Amish Tripathi,English,English,2013,False,Mythology,Young adult,13-17,0.0,0.0,0.0
+BK0101,Five Point Someone,Chetan Bhagat,English,English,2004,False,Contemporary fiction,Young adult,13-17,0.0,0.0,0.0
+BK0102,2 States,Chetan Bhagat,English,English,2009,False,Contemporary fiction,Young adult,13-17,0.0,0.0,0.0
+BK0103,The Zoya Factor,Anuja Chauhan,English,English,2008,False,Contemporary fiction,Adult,18+,0.0,8.0,0.0
+BK0104,Em and the Big Hoom,Jerry Pinto,English,English,2012,False,Literary fiction,Adult,18+,3.0,22.0,20.0
+BK0105,The Ministry of Utmost Happiness,Arundhati Roy,English,English,2017,False,Literary fiction,Adult,18+,101.0,401.0,409.0
+BK0106,Sacred Games,Vikram Chandra,English,English,2006,False,Mystery & thriller,Adult,18+,4.0,66.0,0.0
+BK0107,Jungle Nama,Amitav Ghosh,English,English,2021,False,Poetry & classics,All ages,18+,0.0,0.0,0.0
+BK0108,The Hungry Tide,Amitav Ghosh,English,English,2004,False,Literary fiction,Adult,18+,34.0,93.0,91.0
+BK0109,Sea of Poppies,Amitav Ghosh,English,English,2008,False,Historical fiction,Adult,18+,55.0,153.0,0.0
+BK0110,The Great Indian Novel,Shashi Tharoor,English,English,1989,False,Literary fiction,Adult,18+,9.0,0.0,0.0
+BK0111,An Era of Darkness,Shashi Tharoor,English,English,2016,False,History,Adult,18+,11.0,0.0,0.0
+BK0112,India After Gandhi,Ramachandra Guha,English,English,2007,False,History,Adult,18+,18.0,59.0,0.0
+BK0113,Sapiens,Yuval Noah Harari,English,Hebrew,2011,False,History,Adult,18+,1092.0,1615.0,6351.0
+BK0114,A Brief History of Time,Stephen Hawking,English,English,1988,False,Science,Adult,18+,71.0,522.0,579.0
+BK0115,Cosmos,Carl Sagan,English,English,1980,False,Science,Adult,18+,69.0,105.0,0.0
+BK0116,The Selfish Gene,Richard Dawkins,English,English,1976,False,Science,Adult,18+,84.0,263.0,0.0
+BK0117,"Surely You're Joking, Mr. Feynman!",Richard Feynman,English,English,1985,False,Biography & memoir,Adult,18+,0.0,0.0,366.0
+BK0118,Atomic Habits,James Clear,English,English,2018,False,Self-help,Adult,18+,965.0,2120.0,5581.0
+BK0119,Ikigai,Hector Garcia & Francesc Miralles,English,Spanish,2016,False,Self-help,Adult,18+,201.0,0.0,0.0
+BK0120,The Alchemist,Paulo Coelho,English,Portuguese,1988,False,Literary fiction,Young adult,13-17,407.0,529.0,1932.0
+BK0121,"Thinking, Fast and Slow",Daniel Kahneman,English,English,2011,False,Non-fiction,Adult,18+,435.0,657.0,2579.0
+BK0122,Rich Dad Poor Dad,Robert Kiyosaki,English,English,1997,False,Self-help,Adult,18+,215.0,1128.0,0.0
+BK0123,The Psychology of Money,Morgan Housel,English,English,2020,False,Self-help,Adult,18+,500.0,1781.0,2098.0
+BK0124,Man's Search for Meaning,Viktor Frankl,English,German,1946,False,Non-fiction,Adult,18+,522.0,1090.0,907.0
+BK0125,The Diary of a Young Girl,Anne Frank,English,Dutch,1947,False,Biography & memoir,Young adult,13-17,255.0,228.0,206.0
+BK0126,I Am Malala,Malala Yousafzai,English,English,2013,False,Biography & memoir,Young adult,13-17,98.0,337.0,421.0
+BK0127,Becoming,Michelle Obama,English,English,2018,False,Biography & memoir,Adult,18+,258.0,229.0,3572.0
+BK0128,Long Walk to Freedom,Nelson Mandela,English,English,1994,False,Biography & memoir,Adult,18+,53.0,277.0,285.0
+BK0129,To Kill a Mockingbird,Harper Lee,English,English,1960,False,Literary fiction,Young adult,13-17,299.0,276.0,1507.0
+BK0130,1984,George Orwell,English,English,1949,False,Literary fiction,Adult,18+,170.0,2390.0,3708.0
+BK0131,Animal Farm,George Orwell,English,English,1945,False,Literary fiction,Young adult,13-17,400.0,616.0,3661.0
+BK0132,Pride and Prejudice,Jane Austen,English,English,1813,False,Literary fiction,Adult,18+,334.0,4707.0,11691.0
+BK0133,Jane Eyre,Charlotte Bronte,English,English,1847,False,Literary fiction,Adult,18+,233.0,341.0,505.0
+BK0134,Great Expectations,Charles Dickens,English,English,1861,False,Literary fiction,Adult,18+,156.0,667.0,768.0
+BK0135,Oliver Twist,Charles Dickens,English,English,1838,False,Literary fiction,Young adult,13-17,87.0,259.0,159.0
+BK0136,A Christmas Carol,Charles Dickens,English,English,1843,False,Literary fiction,All ages,13-17,144.0,587.0,464.0
+BK0137,The Adventures of Tom Sawyer,Mark Twain,English,English,1876,False,Children's fiction,Children,7-9,127.0,711.0,1082.0
+BK0138,Treasure Island,Robert Louis Stevenson,English,English,1883,False,Adventure,Children,4-6,155.0,500.0,312.0
+BK0139,Robinson Crusoe,Daniel Defoe,English,English,1719,False,Adventure,Young adult,13-17,65.0,247.0,161.0
+BK0140,Gulliver's Travels,Jonathan Swift,English,English,1726,False,Adventure,Young adult,13-17,91.0,175.0,34.0
+BK0141,Around the World in Eighty Days,Jules Verne,English,French,1873,False,Adventure,Young adult,13-17,22.0,101.0,88.0
+BK0142,Twenty Thousand Leagues Under the Sea,Jules Verne,English,French,1870,False,Science fiction,Young adult,13-17,54.0,0.0,0.0
+BK0143,The Time Machine,H. G. Wells,English,English,1895,False,Science fiction,Young adult,13-17,100.0,301.0,208.0
+BK0144,Frankenstein,Mary Shelley,English,English,1818,False,Science fiction,Adult,18+,512.0,2691.0,2330.0
+BK0145,The Adventures of Sherlock Holmes,Arthur Conan Doyle,English,English,1892,False,Mystery & thriller,Young adult,13-17,0.0,449.0,157.0
+BK0146,The Hound of the Baskervilles,Arthur Conan Doyle,English,English,1902,False,Mystery & thriller,Young adult,13-17,61.0,328.0,229.0
+BK0147,Murder on the Orient Express,Agatha Christie,English,English,1934,False,Mystery & thriller,Adult,18+,233.0,647.0,1659.0
+BK0148,And Then There Were None,Agatha Christie,English,English,1939,False,Mystery & thriller,Adult,18+,409.0,851.0,1818.0
+BK0149,The Murder of Roger Ackroyd,Agatha Christie,English,English,1926,False,Mystery & thriller,Adult,18+,193.0,1461.0,618.0
+BK0150,The Little Prince,Antoine de Saint-Exupery,English,French,1943,False,Children's fiction,All ages,10-12,283.0,0.0,0.0
+BK0151,Alice's Adventures in Wonderland,Lewis Carroll,English,English,1865,False,Fantasy,Children,10-12,180.0,150.0,284.0
+BK0152,The Jungle Book,Rudyard Kipling,English,English,1894,False,Children's fiction,Children,10-12,21.0,121.0,144.0
+BK0153,Kim,Rudyard Kipling,English,English,1901,False,Adventure,Young adult,13-17,41.0,84.0,181.0
+BK0154,Black Beauty,Anna Sewell,English,English,1877,False,Children's fiction,Children,7-9,93.0,219.0,113.0
+BK0155,Heidi,Johanna Spyri,English,German,1881,False,Children's fiction,Children,7-9,127.0,152.0,111.0
+BK0156,Little Women,Louisa May Alcott,English,English,1868,False,Literary fiction,Young adult,13-17,337.0,1766.0,1835.0
+BK0157,Anne of Green Gables,L. M. Montgomery,English,English,1908,False,Children's fiction,Children,4-6,345.0,1712.0,588.0
+BK0158,The Secret Garden,Frances Hodgson Burnett,English,English,1911,False,Children's fiction,Children,7-9,261.0,637.0,376.0
+BK0159,Peter Pan,J. M. Barrie,English,English,1911,False,Fantasy,Children,10-12,92.0,221.0,309.0
+BK0160,The Wind in the Willows,Kenneth Grahame,English,English,1908,False,Children's fiction,Children,7-9,286.0,293.0,593.0
+BK0161,Charlotte's Web,E. B. White,English,English,1952,False,Children's fiction,Children,10-12,576.0,0.0,1126.0
+BK0162,Charlie and the Chocolate Factory,Roald Dahl,English,English,1964,False,Children's fiction,Children,7-9,456.0,141.0,584.0
+BK0163,Matilda,Roald Dahl,English,English,1988,False,Children's fiction,Children,4-6,382.0,380.0,851.0
+BK0164,The BFG,Roald Dahl,English,English,1982,False,Children's fiction,Children,10-12,259.0,561.0,662.0
+BK0165,James and the Giant Peach,Roald Dahl,English,English,1961,False,Children's fiction,Children,7-9,508.0,159.0,494.0
+BK0166,The Witches,Roald Dahl,English,English,1983,False,Children's fiction,Children,7-9,217.0,615.0,280.0
+BK0167,Fantastic Mr Fox,Roald Dahl,English,English,1970,False,Children's fiction,Children,4-6,396.0,101.0,0.0
+BK0168,"Danny, the Champion of the World",Roald Dahl,English,English,1975,False,Children's fiction,Children,7-9,160.0,96.0,168.0
+BK0169,The Famous Five: Five on a Treasure Island,Enid Blyton,English,English,1942,False,Adventure,Children,10-12,0.0,0.0,0.0
+BK0170,The Secret Seven,Enid Blyton,English,English,1949,False,Adventure,Children,10-12,0.0,0.0,0.0
+BK0171,The Magic Faraway Tree,Enid Blyton,English,English,1943,False,Fantasy,Children,10-12,0.0,2.0,0.0
+BK0172,Malory Towers: First Term at Malory Towers,Enid Blyton,English,English,1946,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0173,The Very Hungry Caterpillar,Eric Carle,English,English,1969,False,Picture book,Children,4-6,710.0,62.0,56.0
+BK0174,Where the Wild Things Are,Maurice Sendak,English,English,1963,False,Picture book,Children,4-6,1040.0,0.0,177.0
+BK0175,The Gruffalo,Julia Donaldson,English,English,1999,False,Picture book,Children,4-6,347.0,0.0,80.0
+BK0176,Room on the Broom,Julia Donaldson,English,English,2001,False,Picture book,Children,4-6,224.0,0.0,64.0
+BK0177,Green Eggs and Ham,Dr. Seuss,English,English,1960,False,Picture book,Children,4-6,600.0,169.0,0.0
+BK0178,The Cat in the Hat,Dr. Seuss,English,English,1957,False,Picture book,Children,4-6,689.0,151.0,0.0
+BK0179,"Oh, the Places You'll Go!",Dr. Seuss,English,English,1990,False,Picture book,Children,4-6,213.0,52.0,0.0
+BK0180,Goodnight Moon,Margaret Wise Brown,English,English,1947,False,Picture book,Children,4-6,304.0,117.0,80.0
+BK0181,The Tale of Peter Rabbit,Beatrix Potter,English,English,1902,False,Picture book,Children,4-6,218.0,60.0,61.0
+BK0182,Winnie-the-Pooh,A. A. Milne,English,English,1926,False,Children's fiction,Children,7-9,208.0,242.0,293.0
+BK0183,Paddington: A Bear Called Paddington,Michael Bond,English,English,1958,False,Children's fiction,Children,4-6,106.0,46.0,199.0
+BK0184,"The Lion, the Witch and the Wardrobe",C. S. Lewis,English,English,1950,False,Fantasy,Children,7-9,416.0,810.0,780.0
+BK0185,The Hobbit,J. R. R. Tolkien,English,English,1937,False,Fantasy,Young adult,13-17,492.0,951.0,6167.0
+BK0186,The Fellowship of the Ring,J. R. R. Tolkien,English,English,1954,False,Fantasy,Young adult,13-17,220.0,535.0,7981.0
+BK0187,Harry Potter and the Philosopher's Stone,J. K. Rowling,English,English,1997,False,Fantasy,Children,7-9,1055.0,1252.0,3232.0
+BK0188,Harry Potter and the Chamber of Secrets,J. K. Rowling,English,English,1998,False,Fantasy,Children,4-6,785.0,287.0,3869.0
+BK0189,Harry Potter and the Prisoner of Azkaban,J. K. Rowling,English,English,1999,False,Fantasy,Children,4-6,530.0,382.0,2866.0
+BK0190,Harry Potter and the Goblet of Fire,J. K. Rowling,English,English,2000,False,Fantasy,Young adult,13-17,647.0,352.0,2414.0
+BK0191,Percy Jackson and the Lightning Thief,Rick Riordan,English,English,2005,False,Fantasy,Children,4-6,968.0,1313.0,1545.0
+BK0192,Diary of a Wimpy Kid,Jeff Kinney,English,English,2007,False,Children's fiction,Children,10-12,0.0,1265.0,474.0
+BK0193,Diary of a Wimpy Kid: Rodrick Rules,Jeff Kinney,English,English,2008,False,Children's fiction,Children,7-9,588.0,1451.0,382.0
+BK0194,Wonder,R. J. Palacio,English,English,2012,False,Children's fiction,Children,7-9,375.0,1577.0,203.0
+BK0195,Holes,Louis Sachar,English,English,1998,False,Children's fiction,Children,7-9,349.0,197.0,266.0
+BK0196,The Hunger Games,Suzanne Collins,English,English,2008,False,Science fiction,Young adult,13-17,500.0,2798.0,4983.0
+BK0197,The Fault in Our Stars,John Green,English,English,2012,False,Young adult fiction,Young adult,13-17,146.0,434.0,263.0
+BK0198,Geronimo Stilton: Lost Treasure of the Emerald Eye,Elisabetta Dami,English,Italian,2000,True,Children's fiction,Children,10-12,0.0,0.0,0.0
+BK0199,The Adventures of Captain Underpants,Dav Pilkey,English,English,1997,False,Children's fiction,Children,10-12,936.0,691.0,150.0
+BK0200,Dog Man,Dav Pilkey,English,English,2016,False,Comics & graphic novels,Children,10-12,1348.0,1260.0,0.0
+BK0201,Tintin: The Adventures of Tintin in Tibet,Herge,English,French,1960,False,Comics & graphic novels,Children,7-9,0.0,0.0,0.0
+BK0202,Asterix the Gaul,Goscinny & Uderzo,English,French,1961,False,Comics & graphic novels,Children,7-9,31.0,0.0,0.0
+BK0203,Amar Chitra Katha: Ramayana,Amar Chitra Katha,English,English,1970,False,Comics & graphic novels,Children,10-12,0.0,0.0,0.0
+BK0204,Amar Chitra Katha: Shivaji,Amar Chitra Katha,English,English,1971,False,Comics & graphic novels,Children,7-9,0.0,0.0,0.0
+BK0205,Tinkle Digest,Tinkle,English,English,1980,False,Comics & graphic novels,Children,10-12,0.0,0.0,0.0
+BK0206,Mahabharata (retold),C. Rajagopalachari,English,English,1951,False,Mythology,All ages,13-17,0.0,0.0,0.0
+BK0207,Ramayana (retold),C. Rajagopalachari,English,English,1957,False,Mythology,All ages,10-12,0.0,0.0,0.0
+BK0208,Gajapati Kulapati,Ashok Rajagopalan,English,English,2011,False,Picture book,Children,4-6,0.0,0.0,0.0
+BK0209,Moin and the Monster,Anushka Ravishankar,English,English,2006,False,Children's fiction,Children,4-6,0.0,0.0,0.0
+BK0210,Tiger on a Tree,Anushka Ravishankar,English,English,1997,False,Picture book,Children,4-6,3.0,0.0,0.0
+BK0211,Unbox Your Relationships,Shweta Chandra,English,English,2020,False,Self-help,Adult,18+,0.0,0.0,0.0
+BK0212,Brief Answers to the Big Questions,Stephen Hawking,English,English,2018,False,Science,Young adult,13-17,55.0,57.0,209.0
+BK0213,The Boy Who Harnessed the Wind,William Kamkwamba,English,English,2009,False,Biography & memoir,Young adult,13-17,188.0,104.0,169.0
+BK0214,Hidden Figures,Margot Lee Shetterly,English,English,2016,False,Biography & memoir,Young adult,13-17,300.0,237.0,511.0
+BK0215,Good Night Stories for Rebel Girls,Elena Favilli & Francesca Cavallo,English,English,2016,False,Biography & memoir,Children,7-9,97.0,0.0,0.0
+BK0216,The Elephant Whisperer,Lawrence Anthony,English,English,2009,False,Non-fiction,Adult,18+,69.0,107.0,148.0
+BK0217,My Family and Other Animals,Gerald Durrell,English,English,1956,False,Biography & memoir,Young adult,13-17,86.0,400.0,299.0
+BK0218,Panchatantra,Vishnu Sharma (retold),English,Sanskrit,300,True,Folk tales,Children,7-9,0.0,0.0,0.0
+BK0219,Jataka Tales,Traditional (retold),English,Pali,-300,True,Folk tales,Children,7-9,0.0,0.0,0.0
+BK0220,Aesop's Fables,Aesop (retold),English,Ancient Greek,-550,True,Folk tales,Children,10-12,9.0,0.0,0.0
